@@ -1,0 +1,39 @@
+{
+  "profile": "PDF_OCR_VERIFY_V1",
+  "status": "CANDIDATE_NOT_REGISTERED_NOT_QUALIFIED",
+  "base_revision": "5.2-FROZEN",
+  "runtime_base_commit": "066418b37e949531e9f1da0fa0ff2f07dd3f9c03",
+  "execution_authority": "NONE",
+  "automatic_dispatch": false,
+  "provider_selection": "DEFERRED_APPROVED_LOCAL_OR_SYNTHETIC_ONLY_WORKER",
+  "data_class": "SYNTHETIC_ONLY",
+  "production_case_data": false,
+  "models": [
+    "PP-OCRv5_mobile_det",
+    "korean_PP-OCRv5_mobile_rec",
+    "PP-DocLayoutV4",
+    "PaddleOCR-VL-1.8"
+  ],
+  "requirements": {
+    "python": "3.9–3.13 documented; exact patch must be bound",
+    "paddleocr": ">=3.8.0,<3.9.0",
+    "paddlepaddle": ">=3.2.1; exact CPU or GPU package must be bound",
+    "dependency_lock": "REQUIRED_UNRESOLVED",
+    "model_inventory": "REQUIRED_UNRESOLVED",
+    "egress_attestation": "REQUIRED_UNRESOLVED",
+    "license_review": "REQUIRED_UNRESOLVED"
+  },
+  "stages": [
+    "SOURCE_BIND",
+    "PACKAGE_MODEL_PROVISION",
+    "OFFLINE_PREFLIGHT",
+    "SYNTHETIC_DUAL_INFERENCE",
+    "COORDINATE_AND_PRIVACY_SCORE",
+    "FULL_RESOLUTION_BATCH",
+    "RESULT_RECEIPT"
+  ],
+  "preflight": "preflight.py",
+  "actual_inference_verified": false,
+  "source_write_authority": false,
+  "production_browser_connection": false
+}

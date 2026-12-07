@@ -1,0 +1,25 @@
+{
+  "profile": "PDF_OCR_VERIFY_V1",
+  "python": "PENDING_EXACT_VERSION",
+  "system": "PENDING",
+  "machine": "PENDING",
+  "device": "cpu",
+  "packages": {
+    "paddlepaddle": "PENDING",
+    "paddleocr": "PENDING",
+    "paddlex": "PENDING",
+    "pypdfium2": "PENDING",
+    "Pillow": "PENDING",
+    "reportlab": "PENDING"
+  },
+  "models": {
+    "PP-OCRv5_mobile_det": "PENDING_REVIEWED_SHA256",
+    "korean_PP-OCRv5_mobile_rec": "PENDING_REVIEWED_SHA256",
+    "PP-DocLayoutV4": "PENDING_REVIEWED_SHA256",
+    "PaddleOCR-VL-1.8": "PENDING_REVIEWED_SHA256"
+  },
+  "wheelhouse_sha256": "PENDING",
+  "requirements_sha256": "PENDING",
+  "source_commit": "PENDING",
+  "source_tree": "PENDING"
+}
